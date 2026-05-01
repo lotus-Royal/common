@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gold Cinema Membership</title>
+    <link rel="stylesheet"  href="/Users/kamalshahi/prototype/common.css">
+</head>
+<body>
+
+<ul>
+    <li><a href="loginpage.html">Login</a></li>
+    <li><a href="homepage.html">Home</a></li>
+    <li><a href="searchpage.html">Search</a></li>
+    <li><a href="AboutUS.html">About</a></li>
+</ul>
+
+<header>
+    <div class="search-container">
+        <form action="/search" method="GET">
+            <input type="text" placeholder="Search..." name="search">
+            <button type="submit">Search</button>
+        </form>
+    </div>
+</header>
+
+<h1>Gold Cinema Membership</h1>
+<h2>Please fill out the form below to join our membership program.</h2>
+
+<div class="container">
+    <form id="membership-form" action="common.php" method="POST">
+        <label for="name">FullName:</label>
+        <input type="text" id="name" name="FullName" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="Email" required>
+
+        <label for="address">Address:</label>
+        <input type="text" id="address" name="Address" required>
+
+        <label for="phone-number">PhoneNumber:</label>
+        <input type="number" id="phone-number" name="PhoneNumber" required>
+
+        <label for="username">UserID:</label>
+        <input type="text" id="username" name="UserID" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="Password" required>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+</body>
+</html>
